@@ -36,8 +36,8 @@ export const samples: Sample[] = [
    "It doesn’t."
   ],
   "cover": "/covers/series/rooms.jpg",
-  "buy": null,
-  "buyLabel": "Available in paperback on Amazon",
+  "buy": "https://a.co/d/0ikx8mmU",
+  "buyLabel": "Get the paperback on Amazon",
   "kind": "prose"
  },
  {
