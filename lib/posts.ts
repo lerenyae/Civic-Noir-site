@@ -5,7 +5,7 @@ export const posts: Post[] = [
     slug: "what-finishing-felt-like",
     title: "What Finishing Felt Like",
     category: "Year in Review",
-    date: "January 1, 2027",
+    date: "December 26, 2026",
     excerpt: "I reached the goal I set for myself and felt empty. Here is what filled the space, and what 2027 looks like.",
     content: `This was my first year as a published writer. Contempt came out on Father's Day. The Rooms We Keep followed. For years those two sentences were the whole goal, and I reached it.
 
@@ -23,9 +23,9 @@ So here is what's next.
 
 Good Neighbors comes out February 14. TITHE$ follows on Easter Sunday 2028. Behind them is a list of ideas I can't wait to get to.
 
-I want to be in the room with readers. This year I plan to attend events and to hold more book events here at home. A book feels different when the author is standing in front of you.
+I want to be in the room with readers. In 2027 I plan to attend events and to hold more book events here at home. A book feels different when the author is standing in front of you.
 
-I'm also going to go after an agent. That one makes me nervous, and I'm doing it anyway.
+I'm also looking for an agent. The right fit is going to take work. Getting my novel in front of people matters, and the direction and vision matter more to me, so I'm taking my time.
 
 2027 is going to be bold. The goal is to build the brand behind the books. That means posting more content and sharing more of what I'm learning. A lot of people are sitting on a manuscript or an idea and don't know where to begin. I didn't either. I want to help people find their way into publishing, and I'll show my work as I go.
 
