@@ -2,6 +2,38 @@ export type Post = { slug: string; title: string; category: string; date: string
 
 export const posts: Post[] = [
   {
+    slug: "what-finishing-felt-like",
+    title: "What Finishing Felt Like",
+    category: "Year in Review",
+    date: "January 1, 2027",
+    excerpt: "I reached the goal I set for myself and felt empty. Here is what filled the space, and what 2027 looks like.",
+    content: `This was my first year as a published writer. Contempt came out on Father's Day. The Rooms We Keep followed. For years those two sentences were the whole goal, and I reached it.
+
+Then the feeling I expected never showed up. I felt empty.
+
+Nobody warns you about that part. You spend so long running at a finish line that when you cross it, the adrenaline has nowhere to go. The book was out, the date had passed, and the next morning looked like the one before it. I had expected fireworks. What I got was a question: now what?
+
+What answered it was you.
+
+People bought the books. They read them, and they told me what they thought. Some told me what landed and some told me what didn't, and I needed both. Strangers I will never meet gave their evenings to a world I built. Early readers told me the truth when it would have been easier not to. That support has been a blessing, and it did something the finish line couldn't. It gave me the confidence to tell more stories.
+
+It also settled what kind of writer I want to be. Everyone who opens one of my books is handing me hours they could have spent anywhere. I don't take that lightly. I want a reader to close a chapter and be glad they spent the time. I'm holding myself to that on every page.
+
+So here is what's next.
+
+Good Neighbors comes out February 14. TITHE$ follows on Easter Sunday 2028. Behind them is a list of ideas I can't wait to get to.
+
+I want to be in the room with readers. This year I plan to attend events and to hold more book events here at home. A book feels different when the author is standing in front of you.
+
+I'm also going to go after an agent. That one makes me nervous, and I'm doing it anyway.
+
+2027 is going to be bold. The goal is to build the brand behind the books. That means posting more content and sharing more of what I'm learning. A lot of people are sitting on a manuscript or an idea and don't know where to begin. I didn't either. I want to help people find their way into publishing, and I'll show my work as I go.
+
+Thank you for reading, for sharing, and for telling me what you thought. See you in the new year.
+
+LeRenyae`,
+  },
+  {
     slug: "the-book-is-out",
     title: "The Book Is Out",
     category: "Publication Update",

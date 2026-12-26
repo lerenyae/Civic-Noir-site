@@ -7,6 +7,7 @@ import Reviews from "@/components/Reviews";
 import CoverLoop from "@/components/CoverLoop";
 import StickyBar from "@/components/StickyBar";
 import { comingUp, published, trailers } from "@/lib/catalog";
+import { posts } from "@/lib/posts";
 
 const contempt = books[0];
 const BN_URL = "https://www.barnesandnoble.com/w/contempt-lerenyae-watkins/1150335221?ean=9798995333104";
@@ -166,6 +167,24 @@ export default function Home() {
       </section>
 
       
+      {/* ======================================== */}
+      {/*  Latest dispatch                         */}
+      {/* ======================================== */}
+      <section className="py-24 px-6 border-t border-bone-300/5">
+        <div className="max-w-3xl mx-auto">
+          <SectionReveal>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">Latest dispatch</p>
+            <Link href={`/dispatches/${posts[0].slug}`} className="group block text-center">
+              <p className="text-[10px] font-sans font-light tracking-widest text-bone-300/60 mb-4">{posts[0].date}</p>
+              <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light mb-5 group-hover:text-gold transition-colors duration-300">{posts[0].title}</h2>
+              <p className="font-serif text-lg text-bone-300/75 italic max-w-xl mx-auto mb-8">{posts[0].excerpt}</p>
+              <span className="text-[10px] tracking-ultra uppercase text-gold/80 group-hover:text-gold transition-colors">Read more &rarr;</span>
+            </Link>
+            <p className="text-center mt-10"><Link href="/dispatches" className="btn-secondary">All dispatches</Link></p>
+          </SectionReveal>
+        </div>
+      </section>
+
       {/* ======================================== */}
       {/*  The Summons                             */}
       {/* ======================================== */}
