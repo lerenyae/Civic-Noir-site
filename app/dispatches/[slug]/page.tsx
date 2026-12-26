@@ -17,10 +17,10 @@ export default function PostPage({ params }: { params: { slug: string } }) {
   if (!post) notFound();
   const renderContent = (content: string) => {
     return content.split("\n\n").map((block, i) => {
-      if (block.startsWith("## ")) return <h2 key={i} className="font-serif text-2xl text-bone-200 font-light mt-12 mb-6">{block.replace("## ", "")}</h2>;
+      if (block.startsWith("## ")) return <h2 key={i} className="font-serif text-3xl text-bone-200 font-light mt-12 mb-6">{block.replace("## ", "")}</h2>;
       const parts = block.split(/(\*[^*]+\*)/g);
-      return (<p key={i} className="text-sm text-bone-300/55 font-light leading-[1.9] mb-6">{parts.map((part, j) => {
-        if (part.startsWith("*") && part.endsWith("*")) return <em key={j} className="text-bone-300/70 font-serif text-base">{part.slice(1, -1)}</em>;
+      return (<p key={i} className="font-serif text-lg text-bone-300/80 font-light leading-[1.8] mb-6">{parts.map((part, j) => {
+        if (part.startsWith("*") && part.endsWith("*")) return <em key={j} className="text-bone-300/90">{part.slice(1, -1)}</em>;
         return part;
       })}</p>);
     });
@@ -36,7 +36,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
       <div className="gold-rule max-w-2xl mx-auto" />
       <article className="py-12 px-6"><div className="max-w-2xl mx-auto">
         <SectionReveal>{renderContent(post.content)}</SectionReveal>
-        <SectionReveal delay={100}><div className="gold-rule mt-12 mb-8" /><p className="text-xs text-bone-300/55 font-light italic">Contempt is a civic noir set in Baltimore. Follow the work at{" "}<Link href="/" className="text-gold/75 hover:text-gold transition-colors">lerenyaewatkins.com</Link>.</p></SectionReveal>
+        <SectionReveal delay={100}><div className="gold-rule mt-12 mb-8" /><p className="font-serif text-base text-bone-300/70 font-light italic">Follow the work at lerenyaewatkins.com.</p></SectionReveal>
       </div></article>
     </>
   );
