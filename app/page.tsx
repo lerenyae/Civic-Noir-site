@@ -6,6 +6,7 @@ import { ColdReadCarousel, SummonsViewer } from "@/components/HomeClient";
 import Reviews from "@/components/Reviews";
 import CoverLoop from "@/components/CoverLoop";
 import StickyBar from "@/components/StickyBar";
+import { comingUp, published, trailers } from "@/lib/catalog";
 
 const contempt = books[0];
 const BN_URL = "https://www.barnesandnoble.com/w/contempt-lerenyae-watkins/1150335221?ean=9798995333104";
@@ -84,6 +85,84 @@ export default function Home() {
             <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mt-6">From Contempt</p>
           </div>
         </SectionReveal>
+      </section>
+
+      {/* ======================================== */}
+      {/*  What's coming                           */}
+      {/* ======================================== */}
+      <section className="py-24 px-6 border-t border-bone-300/5">
+        <div className="max-w-5xl mx-auto">
+          <SectionReveal>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">What&rsquo;s coming</p>
+            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">Next on the shelf.</h2>
+            <div className="grid sm:grid-cols-2 gap-10 max-w-3xl mx-auto">
+              {comingUp.map((b) => (
+                <Link key={b.title} href={b.href} className="group block text-center">
+                  <div className="relative aspect-[2/3] max-w-[240px] mx-auto border border-bone-300/10 mb-5 overflow-hidden"><Image src={b.cover} alt={`${b.title} cover`} fill sizes="240px" className="object-cover group-hover:scale-[1.02] transition-transform duration-500" /></div>
+                  <p className="text-[10px] tracking-ultra uppercase text-gold/75 mb-1">{b.genre}</p>
+                  <h3 className="font-serif text-2xl text-bone-100">{b.title}</h3>
+                  <p className="text-sm text-bone-300/70 mt-1">{b.when}</p>
+                  <p className="text-[10px] tracking-ultra uppercase text-bone-300/50 mt-3 group-hover:text-gold transition-colors">Read the first pages</p>
+                </Link>
+              ))}
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
+
+      {/* ======================================== */}
+      {/*  Trailers                                */}
+      {/* ======================================== */}
+      <section className="py-24 px-6 border-t border-bone-300/5">
+        <div className="max-w-5xl mx-auto">
+          <SectionReveal>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">Book trailers</p>
+            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">Watch.</h2>
+            <div className="grid lg:grid-cols-[1.6fr_1fr] gap-8 items-start">
+              <div className="space-y-8">
+                {trailers.filter((t) => t.ratio === "16/9").map((t) => (
+                  <figure key={t.id}>
+                    <div className="relative border border-bone-300/10 overflow-hidden" style={{ aspectRatio: "16/9" }}>
+                      <iframe src={`https://www.youtube-nocookie.com/embed/${t.id}`} title={t.title} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen className="absolute inset-0 w-full h-full" />
+                    </div>
+                    <figcaption className="text-[10px] tracking-ultra uppercase text-bone-300/60 mt-3">{t.title}</figcaption>
+                  </figure>
+                ))}
+              </div>
+              {trailers.filter((t) => t.ratio === "9/16").map((t) => (
+                <figure key={t.id} className="max-w-[300px] mx-auto w-full">
+                  <div className="relative border border-bone-300/10 overflow-hidden" style={{ aspectRatio: "9/16" }}>
+                    <iframe src={`https://www.youtube-nocookie.com/embed/${t.id}`} title={t.title} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen className="absolute inset-0 w-full h-full" />
+                  </div>
+                  <figcaption className="text-[10px] tracking-ultra uppercase text-bone-300/60 mt-3">{t.title}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
+
+      {/* ======================================== */}
+      {/*  Start reading                           */}
+      {/* ======================================== */}
+      <section className="py-24 px-6 border-t border-bone-300/5">
+        <div className="max-w-5xl mx-auto">
+          <SectionReveal>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">Start reading</p>
+            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">The first pages, free.</h2>
+            <div className="grid sm:grid-cols-3 gap-10">
+              {published.map((b) => (
+                <Link key={b.title} href={b.href} className="group block text-center">
+                  <div className="relative aspect-[2/3] max-w-[200px] mx-auto border border-bone-300/10 mb-5 overflow-hidden"><Image src={b.cover} alt={`${b.title} cover`} fill sizes="200px" className="object-cover group-hover:scale-[1.02] transition-transform duration-500" /></div>
+                  <p className="text-[10px] tracking-ultra uppercase text-gold/75 mb-1">{b.genre}</p>
+                  <h3 className="font-serif text-2xl text-bone-100">{b.title}</h3>
+                  <p className="text-[10px] tracking-ultra uppercase text-bone-300/50 mt-3 group-hover:text-gold transition-colors">{b.cta}</p>
+                </Link>
+              ))}
+            </div>
+            <p className="text-center mt-12"><Link href="/read" className="btn-secondary">All samples</Link></p>
+          </SectionReveal>
+        </div>
       </section>
 
       {/* ======================================== */}

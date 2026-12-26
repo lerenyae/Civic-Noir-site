@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SectionReveal from "@/components/SectionReveal";
+import SeriesCarousel from "@/components/SeriesCarousel";
 
 export const metadata: Metadata = {
   title: "What Is Civic Noir? A Definition — LeRenyae Watkins",
@@ -59,6 +60,21 @@ export default function CivicNoirPage() {
             <p className="font-serif text-lg md:text-xl text-bone-300/75 font-light italic mt-4">
               A definition, a lineage, and what separates it from legal thriller.
             </p>
+          </SectionReveal>
+        </div>
+      </section>
+
+      <div className="gold-rule max-w-3xl mx-auto" />
+
+      {/* The series */}
+      <section className="py-16 px-6">
+        <div className="max-w-5xl mx-auto">
+          <SectionReveal>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">The Civic Noir series</p>
+            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-3">Seven books, one city.</h2>
+            <p className="font-serif text-base text-bone-300/70 italic text-center max-w-xl mx-auto mb-12">Two prequels, the trilogy, and two books after. Point at a cover to see what is coming and what it will feel like.</p>
+            <SeriesCarousel />
+            <p className="text-xs text-bone-300/50 text-center mt-10">Contempt is out. Capo is drafted. Complicit is in early development. No release dates appear until they are real.</p>
           </SectionReveal>
         </div>
       </section>

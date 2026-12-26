@@ -94,7 +94,8 @@ Contempt is available now.`,
 
 export const navigation: { label: string; href: string; cta?: boolean; accent?: boolean }[] = [
   { label: "The Book", href: "/books" },
-  { label: "Read", href: "/chapter-one", cta: true },
+  { label: "Read", href: "/read", cta: true },
+  { label: "Civic Noir", href: "/civic-noir" },
   { label: "The Record", href: "/the-record" },
   { label: "The City", href: "/the-map" },
   { label: "Dispatches", href: "/dispatches" },
