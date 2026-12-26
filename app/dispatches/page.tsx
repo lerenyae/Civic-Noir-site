@@ -22,7 +22,7 @@ export default function DispatchesPage() {
                   <span className="text-[10px] font-sans font-light tracking-widest text-bone-300/60">{post.date}</span>
                 </div>
                 <h2 className="font-serif text-2xl md:text-3xl text-bone-200 font-light mb-3 group-hover:text-gold transition-colors duration-300">{post.title}</h2>
-                <p className="text-sm text-bone-300/70 font-light leading-[1.7] max-w-xl">{post.excerpt}</p>
+                <p className="font-serif text-lg text-bone-300/75 font-light leading-[1.7] max-w-xl">{post.excerpt}</p>
               </article>
             </Link>
           </SectionReveal>

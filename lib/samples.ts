@@ -1,5 +1,5 @@
 // Generated from the approved Sample Reads Recommendation (Dec 26, 2026). Text is the manuscript text, unedited.
-export type Sample = { slug: string; title: string; genre: string; label: string; warning: string | null; cover: string; buy: string | null; buyLabel: string; kind: "prose" | "entries"; paras: string[] };
+export type Sample = { slug: string; title: string; genre: string; label: string; warning: string | null; cover: string; buy: string | null; buyLabel: string; kind: "prose" | "entries" | "synopsis"; paras: string[] };
 export const samples: Sample[] = [
  {
   "slug": "the-rooms-we-keep",
@@ -79,61 +79,15 @@ export const samples: Sample[] = [
   "slug": "good-neighbors",
   "title": "Good Neighbors",
   "genre": "Contemporary fiction · A novella in twelve hours",
-  "label": "Chapter Three, “Good Plates”",
+  "label": "Synopsis",
   "warning": null,
   "paras": [
-   "At ten to five the bell rang and I looked at the clock on the stove as if it had lied. Nobody comes early to my house. People come late and bring an apology, and I accept both.",
-   "I answered in a Prairie View T-shirt with a hole in the hem and a satin scarf over my edges, which I had not wrapped for company. Caroline stood on the stoop in a pair of oven mitts, holding a blue Dutch oven out in front of her, a canvas bag over one shoulder. Her hair was clipped up. Her linen shirt had been ironed by somebody who owned an iron.",
-   "“I know,” she said. “I’m early.”",
-   "“You’re alone.”",
-   "“Grant’s at Love. My mother’s plane beat her luggage.” She shifted the pot. “He said come on, you wouldn’t mind. I said you might. I wanted to walk into an empty room one time before the full one.”",
-   "I had nothing for that.",
-   "“Is it hot?” I said, about the pot.",
-   "“No.”",
-   "“Then what are the mitts?”",
-   "“Habit.”",
-   "I went first, because that’s how it’s done, and she came behind me a step slower than she needed to. At the foot of the stairs she stopped. Three nail holes climbed the wall in a diagonal where frames had hung. I’d been meaning to fill them since March.",
-   "“I’ll get to it.”",
-   "“I didn’t say anything.”",
-   "“You looked.”",
-   "“It’s a wall,” Caroline said, and then, to the stairwell, “I’d have looked, too.”",
-   "In the kitchen she set her pot on the back burner without asking which one I never used. She took the room in one slow turn, island, double sink, the pot rack Grant had bolted into a joist in 2016 with one hook bent, and her eyes landed on that rack and left it in the same second. She hung her mitts over my oven door as if there had always been a nail for them.",
-   "“Put me to work.”",
-   "“You’re a guest.”",
-   "“I’m a guest who brought her own spoon.” She took it from the canvas bag, a wooden spoon gone dark at the bowl and flat down one side. “My mother’s. I don’t cook in anybody’s house without it.”",
-   "People who bring their own spoon don’t plan on being fed.",
-   "“You’ve got something.” She touched her own thumbnail.",
-   "I had a curl of black Priorat label under mine that I’d been wearing since McKinney. I picked it out over the trash.",
-   "“Rough day?”",
-   "That was all it took.",
-   "“I’ve been to two stores. I got hugged by a woman I have never met who dropped thirty-four dollars of wine on the First Lady, and then the First Lady looked at her own shoes like I’d done it on purpose. Which I didn’t, and which I thought about.”",
-   "“Odessa Pryor?” Caroline said. “Lavender? Hoops?”",
-   "“You know her?”",
-   "“In March she took both my hands in the narthex and told me she was keeping my situation in her prayers.”",
-   "“What did you say?”",
-   "“Thank you. What do you say? I didn’t know which one she meant.”",
-   "A sound came out of her, short, like she hadn’t signed off on it. I laughed louder than I meant to, and we both heard it and stopped.",
-   "I peeled the plastic off the mac and cheese. The Lawry’s lived by the stove, the big bottle with the red lid I’d been moving to every new bottle since Grant threw the first one at a mouse in 2017, and I shook it across the top, edge to edge, my mother’s way, until the cheese went the color of a good penny.",
-   "“He can’t have that anymore.”",
-   "I kept shaking. “Who?”",
-   "“Grant.” She said it evenly. “His pressure. Since March. No seasoned salt, no bouillon, nothing with a lid you shake. There’s a chart on the refrigerator.”",
-   "“Grant salts watermelon.”",
-   "“He did. I’ve seen him look at one like it owes him money.”",
-   "I screwed the lid back on and stood holding it.",
-   "“He didn’t tell me.”",
-   "“He didn’t think it was yours to know.”",
-   "Plainly, no edge on it, and it went in anyway.",
-   "“It isn’t,” I said.",
-   "“No.” She touched the canvas bag. “I brought his plate. Unsalted. I’ll do it myself.”",
-   "“At my table.”",
-   "“At anybody’s table.”",
-   "I turned the oven to 350.",
-   "Caroline started unpacking her bag.",
-   "I turned it to 425 and slid the pan in on the middle rack."
+   "Saturday, 2 p.m. to Sunday, 2 a.m.",
+   "Every October, Simone’s neighbors come to one dinner. Everybody drops a question in a bowl, nobody signs it, and nothing is off limits. This year it’s at her new house, the first since the divorce. Her ex-husband is still cooking the short ribs, his new wife is bringing the roasting pan, and her oldest friend is finally coming to see the place after nine months of heart reactions and no phone calls. There is an empty chair beside her and a bowl of unsigned questions waiting to be read."
   ],
   "cover": "/covers/series/goodneighbors.jpg",
   "buy": null,
-  "buyLabel": "Releases February 14, 2027",
-  "kind": "prose"
+  "buyLabel": "Paperback, February 14, 2027",
+  "kind": "synopsis"
  }
 ];
