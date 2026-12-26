@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { books, siteConfig } from "@/lib/content";
+import Link from "next/link";
+import { library } from "@/lib/catalog";
 import SectionReveal from "@/components/SectionReveal";
 
 export const metadata: Metadata = { title: "The Book", description: `Contempt — a legal thriller set in Baltimore, 2006. By ${siteConfig.name}.`, openGraph: { title: `Books — ${siteConfig.name}` } };
@@ -49,6 +51,29 @@ export default function BooksPage() {
         </div>
       </section>
       )}
+
+      {/* All books */}
+      <section className="py-20 px-6 border-t border-bone-300/5">
+        <div className="max-w-5xl mx-auto">
+          <SectionReveal>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">The library</p>
+            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">Every book, in one place.</h2>
+            <div className="space-y-10">
+              {library.map((b) => (
+                <div key={b.title} className="grid sm:grid-cols-[140px_1fr] gap-8 items-center">
+                  <div className="relative aspect-[2/3] w-[140px] border border-bone-300/10 mx-auto sm:mx-0"><Image src={b.cover} alt={`${b.title} cover`} fill sizes="140px" className="object-cover" /></div>
+                  <div>
+                    <p className="text-[10px] tracking-ultra uppercase text-gold/75 mb-1">{b.genre} &middot; {b.status}</p>
+                    <h3 className="font-serif text-2xl text-bone-100 mb-2">{b.title}</h3>
+                    <p className="text-sm text-bone-300/75 leading-[1.8] mb-4">{b.blurb}</p>
+                    <Link href={b.href} className="btn-secondary">{b.cta}</Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
 
       {/* Buy links */}
       <section className="py-16 px-6 border-t border-bone-300/5">
