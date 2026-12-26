@@ -102,7 +102,7 @@ export default function Home() {
                   <p className="text-[10px] tracking-ultra uppercase text-gold/75 mb-1">{b.genre}</p>
                   <h3 className="font-serif text-2xl text-bone-100">{b.title}</h3>
                   <p className="text-sm text-bone-300/70 mt-1">{b.when}</p>
-                  <p className="text-[10px] tracking-ultra uppercase text-bone-300/50 mt-3 group-hover:text-gold transition-colors">Read the first pages</p>
+                  <p className="text-[10px] tracking-ultra uppercase text-bone-300/50 mt-3 group-hover:text-gold transition-colors">{b.cta}</p>
                 </Link>
               ))}
             </div>
@@ -148,8 +148,8 @@ export default function Home() {
       <section className="py-24 px-6 border-t border-bone-300/5">
         <div className="max-w-5xl mx-auto">
           <SectionReveal>
-            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">Start reading</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">The first pages, free.</h2>
+            <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">Sample reads</p>
+            <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">Start reading, now.</h2>
             <div className="grid sm:grid-cols-2 gap-10 max-w-2xl mx-auto">
               {published.map((b) => (
                 <Link key={b.title} href={b.href} className="group block text-center">

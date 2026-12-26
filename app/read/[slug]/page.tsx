@@ -10,7 +10,7 @@ export function generateStaticParams() { return samples.map((s) => ({ slug: s.sl
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const s = samples.find((x) => x.slug === params.slug);
   if (!s) return {};
-  return { title: `Read ${s.title}: ${s.label}`, description: `${s.genre}. A free sample read from ${s.title} by LeRenyae Watkins.` };
+  return { title: `Read ${s.title}: ${s.label}`, description: `${s.genre}. A sample read from ${s.title} by LeRenyae Watkins.` };
 }
 
 export default function ReadSample({ params }: { params: { slug: string } }) {

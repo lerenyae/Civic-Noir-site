@@ -32,8 +32,8 @@ export const trailers = [
 ];
 
 export const comingUp = [
-  { title: "Good Neighbors", cover: "/covers/series/goodneighbors.jpg", genre: "Contemporary fiction \u00B7 A novella in twelve hours", when: "February 14, 2027", href: "/read/good-neighbors" },
-  { title: "TITHE$", cover: "/covers/series/tithes.jpg", genre: "Crime fiction \u00B7 South Dallas, 1987", when: "Easter Sunday 2028", href: "/read/tithes" },
+  { title: "Good Neighbors", cover: "/covers/series/goodneighbors.jpg", genre: "Contemporary fiction \u00B7 A novella in twelve hours", when: "February 14, 2027", href: "/read/good-neighbors", cta: "Read a scene" },
+  { title: "TITHE$", cover: "/covers/series/tithes.jpg", genre: "Crime fiction \u00B7 South Dallas, 1987", when: "Easter Sunday 2028", href: "/read/tithes", cta: "Read the opening" },
 ];
 
 export const published = [

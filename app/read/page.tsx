@@ -4,16 +4,16 @@ import Link from "next/link";
 import { samples } from "@/lib/samples";
 import SectionReveal from "@/components/SectionReveal";
 
-export const metadata: Metadata = { title: "Read the first pages", description: "Free sample reads from Contempt, The Rooms We Keep, Good Neighbors and TITHE$ by LeRenyae Watkins." };
+export const metadata: Metadata = { title: "Start reading", description: "Sample reads from Contempt, The Rooms We Keep, Good Neighbors and TITHE$ by LeRenyae Watkins." };
 
 export default function ReadIndex() {
   return (
     <section className="py-20 px-6">
       <div className="max-w-5xl mx-auto">
         <SectionReveal>
-          <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-4">Start reading</p>
-          <h1 className="font-serif text-4xl md:text-5xl text-bone-200 font-light mb-4">The first pages, free.</h1>
-          <p className="font-serif text-lg text-bone-300/75 italic max-w-2xl mb-14">Pick a book and read the opening. Every sample ends on the line that makes the next one the only thing you want.</p>
+          <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-4">Sample reads</p>
+          <h1 className="font-serif text-4xl md:text-5xl text-bone-200 font-light mb-4">Start reading, now.</h1>
+          <p className="font-serif text-lg text-bone-300/75 italic max-w-2xl mb-14">Pick a book and read a sample. No sign-up.</p>
         </SectionReveal>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
           <Link href="/chapter-one" className="group block">
