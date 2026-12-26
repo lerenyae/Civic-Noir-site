@@ -39,7 +39,6 @@ export const comingUp = [
 export const published = [
   { title: "Contempt", cover: "/covers/contempt-cover.png", genre: "Civic noir \u00B7 Courtroom novel", href: "/chapter-one", cta: "Read Chapter One" },
   { title: "The Rooms We Keep", cover: "/covers/series/rooms.jpg", genre: "Literary fiction \u00B7 A novella", href: "/read/the-rooms-we-keep", cta: "Read the opening" },
-  { title: "Greener Grass", cover: "/covers/series/greener.jpg", genre: "Reflections \u00B7 100 short entries", href: "/read/greener-grass", cta: "Read three reflections" },
 ];
 
 export const library = [
@@ -47,5 +46,4 @@ export const library = [
   { title: "The Rooms We Keep", cover: "/covers/series/rooms.jpg", genre: "Literary fiction \u00B7 A novella", status: "Out now in paperback", href: "/read/the-rooms-we-keep", cta: "Read the opening", blurb: "One day in the life of a widower, in a house that will not let go of him." },
   { title: "Good Neighbors", cover: "/covers/series/goodneighbors.jpg", genre: "Contemporary fiction \u00B7 A novella in twelve hours", status: "February 14, 2027", href: "/read/good-neighbors", cta: "Read a scene", blurb: "One dinner party, a bowl of anonymous question cards, and a rule that nothing is off limits." },
   { title: "TITHE$", cover: "/covers/series/tithes.jpg", genre: "Crime fiction \u00B7 South Dallas, 1987", status: "Easter Sunday 2028", href: "/read/tithes", cta: "Read the opening", blurb: "A church, a family, and the money nobody asks about." },
-  { title: "Greener Grass", cover: "/covers/series/greener.jpg", genre: "Reflections \u00B7 100 short entries", status: "Out now", href: "/read/greener-grass", cta: "Read three reflections", blurb: "A hundred short reflections for the nightstand. Open to whatever page the day needs." },
 ];

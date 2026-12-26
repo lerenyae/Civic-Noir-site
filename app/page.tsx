@@ -150,7 +150,7 @@ export default function Home() {
           <SectionReveal>
             <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75 mb-3 text-center">Start reading</p>
             <h2 className="font-serif text-3xl md:text-4xl text-bone-200 font-light text-center mb-12">The first pages, free.</h2>
-            <div className="grid sm:grid-cols-3 gap-10">
+            <div className="grid sm:grid-cols-2 gap-10 max-w-2xl mx-auto">
               {published.map((b) => (
                 <Link key={b.title} href={b.href} className="group block text-center">
                   <div className="relative aspect-[2/3] max-w-[200px] mx-auto border border-bone-300/10 mb-5 overflow-hidden"><Image src={b.cover} alt={`${b.title} cover`} fill sizes="200px" className="object-cover group-hover:scale-[1.02] transition-transform duration-500" /></div>
@@ -163,35 +163,6 @@ export default function Home() {
             <p className="text-center mt-12"><Link href="/read" className="btn-secondary">All samples</Link></p>
           </SectionReveal>
         </div>
-      </section>
-
-      {/* ======================================== */}
-      {/* Official Trailer */}
-      {/* ======================================== */}
-      <section className="py-24 px-6">
-        <SectionReveal>
-          <div className="max-w-2xl mx-auto text-center">
-            <div className="flex items-center justify-center gap-4 mb-10">
-              <div className="h-px flex-1 max-w-[60px] bg-gold/20" />
-              <p className="text-[10px] font-sans font-light tracking-ultra uppercase text-gold/75">Official Trailer</p>
-              <div className="h-px flex-1 max-w-[60px] bg-gold/20" />
-            </div>
-            <div className="relative mx-auto" style={{ maxWidth: "360px" }}>
-              <div className="relative overflow-hidden border border-bone-300/5" style={{ aspectRatio: "9/16" }}>
-                <iframe
-                  src="https://www.youtube.com/embed/DVzU_lJ1RU0"
-                  width="100%"
-                  height="100%"
-                  frameBorder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  title="Contempt — Official Trailer"
-                  className="absolute inset-0 w-full h-full"
-                />
-              </div>
-            </div>
-          </div>
-        </SectionReveal>
       </section>
 
       

@@ -135,21 +135,5 @@ export const samples: Sample[] = [
   "buy": null,
   "buyLabel": "Releases February 14, 2027",
   "kind": "prose"
- },
- {
-  "slug": "greener-grass",
-  "title": "Greener Grass",
-  "genre": "Reflections · 100 short entries",
-  "label": "Three reflections",
-  "warning": null,
-  "paras": [
-   "4|Hanging Gardens|A dandelion will crack four inches of asphalt to reach the sun. It never applied for a permit, never checked whether a parking lot was an approved place to be alive — it just wanted the light more than the concrete wanted to stay whole. The dream you keep apologizing for takes space the same way: not by permission, by force of wanting. Push through the lot. Nobody paves for the flowers.",
-   "26|The Kind of Love That Stays|Fireworks get the crowd — the gasp, the photo, the craned necks. They also last four seconds and leave smoke. The pilot light gets nothing: a small blue flame in a metal box in the basement, unphotographed, unthanked, burning steady for thirty years so the house is warm every single morning without anyone wondering why. Everyone chases the fireworks kind of love. The kind that stays is the pilot light. Go find out who’s been keeping you warm while you watched the sky.",
-   "57|Healing Isn’t Linear|The line on a heart monitor that means everything’s fine is the jagged one — spike, drop, spike, drop, no two beats alike. The smooth line, the one that finally stops wavering, is the one that clears the room and starts the alarms. You’ve been praying your recovery goes flat: no bad days, no backslide, a clean climb to fine. Nothing alive makes that shape. The dips aren’t the healing failing — the dips are the proof you still have a pulse."
-  ],
-  "cover": "/covers/series/greener.jpg",
-  "buy": null,
-  "buyLabel": "From Reigning Words Publishing",
-  "kind": "entries"
  }
 ];

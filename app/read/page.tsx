@@ -4,7 +4,7 @@ import Link from "next/link";
 import { samples } from "@/lib/samples";
 import SectionReveal from "@/components/SectionReveal";
 
-export const metadata: Metadata = { title: "Read the first pages", description: "Free sample reads from Contempt, The Rooms We Keep, Good Neighbors, TITHE$ and Greener Grass by LeRenyae Watkins." };
+export const metadata: Metadata = { title: "Read the first pages", description: "Free sample reads from Contempt, The Rooms We Keep, Good Neighbors and TITHE$ by LeRenyae Watkins." };
 
 export default function ReadIndex() {
   return (
