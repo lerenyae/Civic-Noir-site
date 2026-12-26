@@ -1,12 +1,15 @@
 {
-    "rewrites": [
-          {
-                  "source": "/chapter-one",
-                  "destination": "/chapter-one.html"
-          },
-          {
-                  "source": "/the-map",
-                  "destination": "/the-map.html"
-          }
-    ]
+  "rewrites": [
+    {
+      "source": "/chapter-one",
+      "destination": "/chapter-one.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/the-map",
+      "destination": "/civic-noir",
+      "permanent": false
+    }
+  ]
 }

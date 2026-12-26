@@ -7,9 +7,14 @@ const nextConfig = {
         source: '/chapter-one',
         destination: '/chapter-one.html',
       },
+    ];
+  },
+  async redirects() {
+    return [
       {
-                source: '/the-map',
-                destination: '/the-map.html',
+        source: '/the-map',
+        destination: '/civic-noir',
+        permanent: false,
       },
     ];
   },

@@ -97,7 +97,6 @@ export const navigation: { label: string; href: string; cta?: boolean; accent?: 
   { label: "Read", href: "/read", cta: true },
   { label: "Civic Noir", href: "/civic-noir" },
   { label: "The Record", href: "/the-record" },
-  { label: "The City", href: "/the-map" },
   { label: "Dispatches", href: "/dispatches" },
   { label: "About", href: "/about" },
   { label: "Media", href: "/media" },

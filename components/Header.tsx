@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { siteConfig, navigation } from "@/lib/content";
 
-const staticRoutes = new Set(["/chapter-one", "/the-map"]);
+const staticRoutes = new Set(["/chapter-one"]);
 
 function NavItem({ href, className, onClick, children }: { href: string; className: string; onClick?: () => void; children: React.ReactNode }) {
   if (staticRoutes.has(href)) {
